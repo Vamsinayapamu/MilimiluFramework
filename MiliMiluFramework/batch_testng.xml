@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="eccomerce.milimili.testcases.SmokeTest"/>
+      <class name="eccomerce.milimili.testcases.OneProductAddToCart"/>
+      <class name="eccomerce.milimili.testcases.AddMultipleProducts"/>
+      <class name="eccomerce.milimili.testcases.AddProductUsingSearchBar"/>
+      <class name="eccomerce.milimili.testcases.IntegrationTest"/>
+      <class name="eccomerce.milimili.testcases.IncreaseProduct"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
